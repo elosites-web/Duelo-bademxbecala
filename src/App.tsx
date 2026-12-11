@@ -22,7 +22,7 @@ import { ScrollProgressBar } from './components/ScrollProgressBar';
 export default function App() {
   // Players state with local persistence
   const [players, setPlayers] = useState<Player[]>(() => {
-    const saved = localStorage.getItem('badem_becala_players_v4');
+    const saved = localStorage.getItem('badem_becala_players_v5');
     if (saved) {
       try {
         return JSON.parse(saved);
@@ -39,7 +39,7 @@ export default function App() {
   const [isConfirmModalOpen, setIsConfirmModalOpen] = useState(false);
 
   useEffect(() => {
-    localStorage.setItem('badem_becala_players_v4', JSON.stringify(players));
+    localStorage.setItem('badem_becala_players_v5', JSON.stringify(players));
   }, [players]);
 
   const handleAddPlayer = (newPlayer: Player) => {
