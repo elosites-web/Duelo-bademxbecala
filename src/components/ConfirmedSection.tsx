@@ -85,7 +85,7 @@ export const ConfirmedSection: React.FC = () => {
             </h3>
             <div className="flex items-center gap-2.5 px-3 py-2 rounded-lg bg-slate-950/70 border border-slate-800 text-sm text-slate-100">
               <span className="font-semibold">{CONFIRMED_REFEREE}</span>
-              <span className="text-xs text-slate-400">apita no lugar do Tico + churrasco</span>
+              <span className="text-xs text-slate-400">árbitro oficial do clássico</span>
               <CheckCircle2 className="w-4 h-4 text-amber-400 ml-auto shrink-0" />
             </div>
           </div>

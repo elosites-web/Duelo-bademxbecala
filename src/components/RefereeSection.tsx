@@ -53,7 +53,7 @@ export const RefereeSection: React.FC = () => {
             consciência tranquila.
           </p>
           <p className="mt-3 inline-block px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-bold bg-amber-500/15 text-amber-300 border border-amber-500/40">
-            Nesta edição (12/12/2026), quem apita é o Murilo — no lugar do Tico.
+            Confirmado nesta edição (12/12/2026): o apito continua com o Tico.
           </p>
         </div>
 

@@ -546,8 +546,8 @@ export const CONFIRMED_PLAYERS: string[] = [
   'Lucas do Flavinho',
 ];
 
-// Arbitragem desta edição (no lugar do Tico) + churrasco
-export const CONFIRMED_REFEREE: string = 'Murilo';
+// Arbitragem desta edição: Tico segue como árbitro oficial
+export const CONFIRMED_REFEREE: string = 'Tico';
 
 // Convidados confirmados só para a resenha/churrasco no Bar do Alex
-export const CONFIRMED_RESENHA: string[] = ['Everton', 'Burguês', 'Finado', 'Orecio'];
+export const CONFIRMED_RESENHA: string[] = ['Everton', 'Murilo', 'Burguês', 'Finado', 'Orecio'];
