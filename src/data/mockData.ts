@@ -526,7 +526,7 @@ export const CONFIRMED_PLAYERS: string[] = [
   'Negão (Daniel)',
   'Robertinho',
   'Biano',
-  'Guilherne',
+  'Guilherme',
   'Vitinho',
   'Nani',
   'Vitão / Heitor',
