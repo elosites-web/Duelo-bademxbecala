@@ -334,6 +334,29 @@ export const INITIAL_PLAYERS: Player[] = [
     famousQuote: 'Bora pro clássico!',
     skillTag: 'Confirmado',
   },
+  {
+    id: 'badem-15',
+    name: 'Jô',
+    nickname: 'Atacante',
+    number: 15,
+    team: 'badem',
+    position: 'Atacante',
+    roleDescription: 'Confirmado para o clássico de 12/12/2026 e para a resenha no Bar do Alex',
+    avatarUrl: 'https://ui-avatars.com/api/?name=J%C3%B4&background=1d4ed8&color=fff&bold=true&size=256',
+    pitchCoords: { x: 0, y: 0 },
+    confirmed: true,
+    starter: false,
+    editionHistory: {
+      appearances: 0,
+      goals: 0,
+      assists: 0,
+      yellowCards: 0,
+      bbqRating: 'Confirmado no jogo e no churrasco',
+      bestMoment: 'Escalado para a edição 2026 do clássico.',
+    },
+    famousQuote: 'Bora pro clássico!',
+    skillTag: 'Confirmado',
+  },
   // AMIGOS DO BECALA (Vermelho & Branco) — 11 titulares + banco de reservas,
   {
     id: 'becala-1',
@@ -743,19 +766,19 @@ export const INITIAL_VOTES: VoteOption[] = [
   {
     playerId: 'badem-3',
     playerName: 'Badem',
-    nickname: 'Capitão',
+    nickname: 'Capitão · Zagueiro',
     team: 'badem',
     category: 'cheia',
-    reason: 'Capitão dos Amigos do Badem',
+    reason: 'Capitão e zagueiro dos Amigos do Badem',
     votes: 0,
   },
   {
     playerId: 'becala-6',
     playerName: 'Becala',
-    nickname: 'Capitão',
+    nickname: 'Capitão · Volante',
     team: 'becala',
     category: 'cheia',
-    reason: 'Capitão dos Amigos do Becala',
+    reason: 'Capitão e volante dos Amigos do Becala',
     votes: 0,
   },
   {
@@ -770,10 +793,10 @@ export const INITIAL_VOTES: VoteOption[] = [
   {
     playerId: 'becala-9',
     playerName: 'Vinícius',
-    nickname: 'Confirmado',
+    nickname: 'Meia',
     team: 'becala',
     category: 'cheia',
-    reason: 'Escalado no time do Becala',
+    reason: 'Meia titular do time do Becala',
     votes: 0,
   },
 
@@ -961,6 +984,7 @@ export const CONFIRMED_PLAYERS: string[] = [
   'Flavinho',
   'Lucas do Flavinho',
   'Zé Bolivia',
+  'Jô',
 ];
 
 // Arbitragem desta edição: Tico segue como árbitro oficial

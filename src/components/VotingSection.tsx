@@ -13,7 +13,7 @@ interface VotingSectionProps {
 export const VotingSection: React.FC<VotingSectionProps> = ({ players }) => {
   const [activeCategory, setActiveCategory] = useState<'cheia' | 'murcha'>('cheia');
   const [votes, setVotes] = useState<VoteOption[]>(() => {
-    const saved = localStorage.getItem('badem_becala_votes');
+    const saved = localStorage.getItem('badem_becala_votes_v2');
     if (saved) {
       try {
         return JSON.parse(saved);
@@ -25,7 +25,7 @@ export const VotingSection: React.FC<VotingSectionProps> = ({ players }) => {
   });
 
   const [hasVoted, setHasVoted] = useState<{ cheia?: string; murcha?: string }>(() => {
-    const saved = localStorage.getItem('badem_becala_user_votes');
+    const saved = localStorage.getItem('badem_becala_user_votes_v2');
     if (saved) {
       try {
         return JSON.parse(saved);
@@ -42,11 +42,11 @@ export const VotingSection: React.FC<VotingSectionProps> = ({ players }) => {
   const [customReason, setCustomReason] = useState('');
 
   useEffect(() => {
-    localStorage.setItem('badem_becala_votes', JSON.stringify(votes));
+    localStorage.setItem('badem_becala_votes_v2', JSON.stringify(votes));
   }, [votes]);
 
   useEffect(() => {
-    localStorage.setItem('badem_becala_user_votes', JSON.stringify(hasVoted));
+    localStorage.setItem('badem_becala_user_votes_v2', JSON.stringify(hasVoted));
   }, [hasVoted]);
 
   const triggerVoteCelebration = (candidateId: string, category: 'cheia' | 'murcha') => {
