@@ -256,13 +256,13 @@ export const INITIAL_PLAYERS: Player[] = [
   },
   {
     id: 'badem-12',
-    name: 'Vinícius',
+    name: 'Thiago Itupeva',
     nickname: 'Confirmado',
     number: 12,
     team: 'badem',
     position: 'Linha',
     roleDescription: 'Confirmado para o clássico de 12/12/2026 e para a resenha no Bar do Alex',
-    avatarUrl: 'https://ui-avatars.com/api/?name=Vin%C3%ADcius&background=1d4ed8&color=fff&bold=true&size=256',
+    avatarUrl: 'https://ui-avatars.com/api/?name=Thiago%20Itupeva&background=1d4ed8&color=fff&bold=true&size=256',
     pitchCoords: { x: 43, y: 20 },
     confirmed: true,
     editionHistory: {
@@ -278,13 +278,13 @@ export const INITIAL_PLAYERS: Player[] = [
   },
   {
     id: 'badem-13',
-    name: 'Thiago Itupeva',
+    name: 'Thales',
     nickname: 'Confirmado',
     number: 13,
     team: 'badem',
     position: 'Linha',
     roleDescription: 'Confirmado para o clássico de 12/12/2026 e para a resenha no Bar do Alex',
-    avatarUrl: 'https://ui-avatars.com/api/?name=Thiago%20Itupeva&background=1d4ed8&color=fff&bold=true&size=256',
+    avatarUrl: 'https://ui-avatars.com/api/?name=Thales&background=1d4ed8&color=fff&bold=true&size=256',
     pitchCoords: { x: 43, y: 80 },
     confirmed: true,
     editionHistory: {
@@ -300,31 +300,9 @@ export const INITIAL_PLAYERS: Player[] = [
   },
   {
     id: 'badem-14',
-    name: 'Thales',
-    nickname: 'Confirmado',
-    number: 14,
-    team: 'badem',
-    position: 'Linha',
-    roleDescription: 'Confirmado para o clássico de 12/12/2026 e para a resenha no Bar do Alex',
-    avatarUrl: 'https://ui-avatars.com/api/?name=Thales&background=1d4ed8&color=fff&bold=true&size=256',
-    pitchCoords: { x: 36, y: 45 },
-    confirmed: true,
-    editionHistory: {
-      appearances: 0,
-      goals: 0,
-      assists: 0,
-      yellowCards: 0,
-      bbqRating: 'Confirmado no jogo e no churrasco',
-      bestMoment: 'Escalado para a edição 2026 do clássico.',
-    },
-    famousQuote: 'Bora pro clássico!',
-    skillTag: 'Confirmado',
-  },
-  {
-    id: 'badem-15',
     name: 'Badem',
     nickname: 'Capitão',
-    number: 15,
+    number: 14,
     team: 'badem',
     position: 'Capitão',
     roleDescription: 'Confirmado para o clássico de 12/12/2026 e para a resenha no Bar do Alex',
@@ -521,13 +499,13 @@ export const INITIAL_PLAYERS: Player[] = [
   },
   {
     id: 'becala-9',
-    name: 'Riscos',
+    name: 'Vinícius',
     nickname: 'Confirmado',
     number: 9,
     team: 'becala',
     position: 'Linha',
     roleDescription: 'Confirmado para o clássico de 12/12/2026 e para a resenha no Bar do Alex',
-    avatarUrl: 'https://ui-avatars.com/api/?name=Riscos&background=b91c1c&color=fff&bold=true&size=256',
+    avatarUrl: 'https://ui-avatars.com/api/?name=Vin%C3%ADcius&background=b91c1c&color=fff&bold=true&size=256',
     pitchCoords: { x: 64, y: 25 },
     confirmed: true,
     editionHistory: {
@@ -711,7 +689,7 @@ export const PAST_EDITIONS: PastEdition[] = [
 export const INITIAL_VOTES: VoteOption[] = [
   // BOLA CHEIA (Os Craques do Ano)
   {
-    playerId: 'badem-15',
+    playerId: 'badem-14',
     playerName: 'Badem',
     nickname: 'Capitão',
     team: 'badem',
@@ -738,12 +716,12 @@ export const INITIAL_VOTES: VoteOption[] = [
     votes: 0,
   },
   {
-    playerId: 'becala-10',
-    playerName: 'Riscos',
-    nickname: 'O Misterioso',
+    playerId: 'becala-9',
+    playerName: 'Vinícius',
+    nickname: 'Confirmado',
     team: 'becala',
     category: 'cheia',
-    reason: 'Ninguém sabe quem é, mas já está escalado',
+    reason: 'Escalado no time do Becala',
     votes: 0,
   },
 
@@ -930,7 +908,6 @@ export const CONFIRMED_PLAYERS: string[] = [
   'Thales',
   'Flavinho',
   'Lucas do Flavinho',
-  'Riscos',
 ];
 
 // Arbitragem desta edição: Tico segue como árbitro oficial
