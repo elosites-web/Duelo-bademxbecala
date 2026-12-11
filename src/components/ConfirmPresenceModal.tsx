@@ -148,9 +148,9 @@ export const ConfirmPresenceModal: React.FC<ConfirmPresenceModalProps> = ({
                 <div className="flex items-center gap-1.5 text-amber-400 font-bold">
                   <AlertCircle className="w-4 h-4" /> Status Atual:
                 </div>
-                <p>• Data: <strong>Dezembro de 2026</strong> (Dia a ser definido)</p>
-                <p>• Horário: <strong>A definir</strong></p>
-                <p>• Local: <strong>Arena / Campo a ser anunciado</strong></p>
+                <p>• Data: <strong>Sábado, 12 de dezembro de 2026</strong></p>
+                <p>• Horário: <strong>12h00</strong> (resenha/churrasco depois, no Bar do Alex)</p>
+                <p>• Local: <strong>Centro Esportivo Aramis Polli — Vila Hortolândia</strong></p>
               </div>
 
               <div>

@@ -218,7 +218,7 @@ export const PlayerDetailModal: React.FC<PlayerDetailModalProps> = ({
               
               <div className="mt-2 flex items-center gap-1.5 text-xs text-emerald-400 font-medium">
                 <CheckCircle2 className="w-3.5 h-3.5" />
-                <span>Confirmado para Dezembro/2026</span>
+                <span>Confirmado para 12/12/2026</span>
               </div>
             </div>
           </div>
@@ -285,7 +285,7 @@ export const PlayerDetailModal: React.FC<PlayerDetailModalProps> = ({
               <div className="p-3.5 rounded-xl bg-slate-950 border border-slate-800">
                 <div className="flex items-center justify-between mb-2">
                   <span className="text-xs font-bold text-white uppercase tracking-wider flex items-center gap-1">
-                    <Calendar className="w-3.5 h-3.5 text-emerald-400" /> Detalhes de Dezembro/2026
+                    <Calendar className="w-3.5 h-3.5 text-emerald-400" /> Detalhes do clássico
                   </span>
                   <span className="text-[10px] text-emerald-400 font-bold bg-emerald-500/10 px-2 py-0.5 rounded border border-emerald-500/20">
                     Escalado
@@ -293,19 +293,19 @@ export const PlayerDetailModal: React.FC<PlayerDetailModalProps> = ({
                 </div>
                 <div className="grid grid-cols-3 gap-2 text-xs">
                   <div className="p-2 rounded bg-slate-900 border border-slate-800">
-                    <span className="text-slate-400 block text-[10px]">Mês / Ano</span>
-                    <span className="font-semibold text-white">Dezembro/26</span>
-                    <span className="text-[10px] text-amber-400 block">Dia a definir</span>
+                    <span className="text-slate-400 block text-[10px]">Data</span>
+                    <span className="font-semibold text-white">12/12/2026</span>
+                    <span className="text-[10px] text-emerald-400 block">Sábado</span>
                   </div>
                   <div className="p-2 rounded bg-slate-900 border border-slate-800">
                     <span className="text-slate-400 block text-[10px]">Horário</span>
-                    <span className="font-semibold text-white">A definir</span>
-                    <span className="text-[10px] text-slate-400 block">(Tarde/Noite)</span>
+                    <span className="font-semibold text-white">12h00</span>
+                    <span className="text-[10px] text-slate-400 block">Resenha após</span>
                   </div>
                   <div className="p-2 rounded bg-slate-900 border border-slate-800">
                     <span className="text-slate-400 block text-[10px]">Local</span>
-                    <span className="font-semibold text-white truncate block">A definir</span>
-                    <span className="text-[10px] text-slate-400 block">(Arena da região)</span>
+                    <span className="font-semibold text-white truncate block">Aramis Polli</span>
+                    <span className="text-[10px] text-slate-400 block">Vila Hortolândia</span>
                   </div>
                 </div>
               </div>
