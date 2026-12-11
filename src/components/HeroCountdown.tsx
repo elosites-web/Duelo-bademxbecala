@@ -59,8 +59,10 @@ export const HeroCountdown: React.FC<HeroCountdownProps> = ({ onOpenConfirmModal
 
   const handleShareWhatsApp = () => {
     const text = encodeURIComponent(
-      '⚽ *JOGO FESTIVO DE FIM DE ANO: Amigos do Badem VS Amigos do Becala*\n\n' +
-      '🔥 É sábado, 12/12/2026 às 12h, no Centro Esportivo Aramis Polli (Vila Hortolândia)! Depois do jogo, resenha e churrasco no Bar do Alex. Confira os confirmados e vote no Bola Cheia vs Bola Murcha:\n' +
+      '⚽ JOGO FESTIVO DE FIM DE ANO: Amigos do Badem VS Amigos do Becala\n\n' +
+      '🔥 É sábado, *12/12/2026 às 12h*, no Centro Esportivo Aramis Polli (Vila Hortolândia)!\n\n' +
+      'Depois do jogo, resenha e churrasco no Bar do Alex.\n\n' +
+      'Confira os confirmados e vote no Bola Cheia vs Bola Murcha após o jogo:\n\n' +
       window.location.href
     );
     const whatsappUrl = `https://api.whatsapp.com/send?text=${text}`;
