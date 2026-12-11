@@ -1,6 +1,6 @@
 export type TeamType = 'badem' | 'becala' | 'comissao' | 'todos';
 
-export type PlayerPosition = 'Goleiro' | 'Zagueiro' | 'Lateral' | 'Meio-Campo' | 'Atacante' | 'Comissão do Churrasco';
+export type PlayerPosition = 'Goleiro' | 'Zagueiro' | 'Lateral' | 'Meio-Campo' | 'Atacante' | 'Linha' | 'Capitão';
 
 export interface Player {
   id: string;
@@ -13,6 +13,7 @@ export interface Player {
   avatarUrl: string;
   pitchCoords: { x: number; y: number }; // percentage on pitch (0-100)
   confirmed: boolean;
+  starter?: boolean; // true = titular no campo tático (11 por lado); false = banco de reservas
   editionHistory: {
     appearances: number;
     goals: number;

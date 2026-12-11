@@ -17,9 +17,13 @@ export const InteractivePitch: React.FC<InteractivePitchProps> = ({
   const [hoveredPlayer, setHoveredPlayer] = useState<Player | null>(null);
 
   const filteredPlayers = players.filter((p) => {
+    if (p.starter === false) return false; // banco de reservas fica fora do gramado
     if (teamFilter === 'all') return true;
     return p.team === teamFilter;
   });
+
+  const benchBadem = players.filter((p) => p.team === 'badem' && p.starter === false);
+  const benchBecala = players.filter((p) => p.team === 'becala' && p.starter === false);
 
   return (
     <section id="campo" className="py-14 sm:py-20 bg-slate-950/70 backdrop-blur-[2px] relative overflow-hidden">
@@ -210,7 +214,7 @@ export const InteractivePitch: React.FC<InteractivePitchProps> = ({
           {/* Player Pins */}
           {filteredPlayers.map((player) => {
             const isBadem = player.team === 'badem';
-            const isCaptain = player.number === 10 && isBadem || player.number === 9 && !isBadem;
+            const isCaptain = player.name === 'Badem' || player.name === 'Becala';
 
             return (
               <div
@@ -305,6 +309,39 @@ export const InteractivePitch: React.FC<InteractivePitchProps> = ({
             </div>
           )}
 
+        </div>
+
+
+        {/* Banco de Reservas */}
+        <div className="mt-6 grid sm:grid-cols-2 gap-4">
+          {[
+            { title: 'Banco de Reservas — Amigos do Badem', bench: benchBadem, blue: true },
+            { title: 'Banco de Reservas — Amigos do Becala', bench: benchBecala, blue: false },
+          ].map(({ title, bench, blue }) => (
+            <div key={title} className="bg-slate-900/80 border border-slate-800 rounded-2xl p-4">
+              <h3 className={`font-display font-black uppercase text-sm tracking-wide mb-3 ${blue ? 'text-blue-300' : 'text-red-300'}`}>
+                🪑 {title} ({bench.length})
+              </h3>
+              <div className="flex flex-wrap gap-2">
+                {bench.map((player) => (
+                  <button
+                    key={player.id}
+                    onClick={() => onSelectPlayer(player)}
+                    className={`flex items-center gap-2 pl-1 pr-3 py-1 rounded-full border text-xs font-bold text-slate-100 transition-all hover:scale-105 cursor-pointer ${
+                      blue
+                        ? 'bg-blue-600/15 border-blue-500/40 hover:border-blue-400'
+                        : 'bg-red-600/15 border-red-500/40 hover:border-red-400'
+                    }`}
+                    aria-label={`Ver perfil de ${player.name} (reserva)`}
+                  >
+                    <img src={player.avatarUrl} alt={player.name} referrerPolicy="no-referrer" className="w-7 h-7 rounded-full object-cover border border-white/30" />
+                    {player.name}
+                    <span className={`text-[10px] font-black ${blue ? 'text-blue-300' : 'text-red-300'}`}>#{player.number}</span>
+                  </button>
+                ))}
+              </div>
+            </div>
+          ))}
         </div>
 
         {/* Interaction Guidance Banner */}
