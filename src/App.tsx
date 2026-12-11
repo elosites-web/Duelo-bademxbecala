@@ -6,6 +6,7 @@ import { HeroCountdown } from './components/HeroCountdown';
 import { InteractivePitch } from './components/InteractivePitch';
 import { PlayerDetailModal } from './components/PlayerDetailModal';
 import { SquadsSection } from './components/SquadsSection';
+import { ConfirmedSection } from './components/ConfirmedSection';
 import { VotingSection } from './components/VotingSection';
 import { HistorySection } from './components/HistorySection';
 import { RefereeSection } from './components/RefereeSection';
@@ -94,6 +95,11 @@ export default function App() {
             onSelectPlayer={(p) => setSelectedPlayer(p)}
             onOpenConfirmModal={() => setIsConfirmModalOpen(true)}
           />
+        </ScrollReveal>
+
+        {/* Official confirmed list for 12/12/2026 */}
+        <ScrollReveal>
+          <ConfirmedSection />
         </ScrollReveal>
 
         {/* Voting System: Bola Cheia vs Bola Murcha */}

@@ -2,10 +2,10 @@ import { Player, MatchInfo, PastEdition, VoteOption, GalleryPhoto, WallComment }
 
 export const MATCH_INFO: MatchInfo = {
   monthYear: 'Dezembro / 2026',
-  targetDate: '2026-12-01T00:00:00', // Início de dezembro/2026 (dia exato ainda a definir)
-  statusDate: 'Dezembro de 2026 (Dia a definir)',
-  statusTime: 'Horário a definir (Previsão: Tarde/Noite)',
-  statusLocation: 'Local a definir (Arena / Campo de Futebol Society/Campo Oficial)',
+  targetDate: '2026-12-12T12:00:00', // Sábado, 12/12/2026 às 12h
+  statusDate: 'Sábado, 12 de dezembro de 2026',
+  statusTime: '12h00',
+  statusLocation: 'Centro Esportivo Aramis Polli — Vila Hortolândia',
   editionNumber: 'Clássico Tradicional de Fim de Ano',
   description: 'A maior festa esportiva da nossa turma! Um confronto histórico onde a rivalidade fica dentro das quatro linhas e o abraço fraterno, o pagode e a picanha comandam o pós-jogo.',
 };
@@ -510,3 +510,44 @@ export const INITIAL_WALL_COMMENTS: WallComment[] = [
     likes: 28,
   },
 ];
+
+// Lista oficial de confirmados — edição 12/12/2026
+// Jogo: Centro Esportivo Aramis Polli (Vila Hortolândia), sábado às 12h
+// Resenha/churrasco depois do jogo: Bar do Alex (Vila Hortolândia)
+export const CONFIRMED_PLAYERS: string[] = [
+  'Badem',
+  'Diego Badem',
+  'Du Badem',
+  'Leandro Argentino',
+  'Juan Argentino (Goleiro)',
+  'Becala',
+  'Pierre',
+  'Marco',
+  'Negão (Daniel)',
+  'Robertinho',
+  'Biano',
+  'Guilherne',
+  'Vitinho',
+  'Nani',
+  'Vitão / Heitor',
+  'Piva',
+  'Buiu (Marcos Alexandre)',
+  'Daniel (Danilo)',
+  'Piu',
+  'Rai',
+  'Yago',
+  'Isaac',
+  'Mazinho',
+  'Vinícius',
+  'Thiago Itupeva',
+  'Rincon',
+  'Thales',
+  'Flavinho',
+  'Lucas do Flavinho',
+];
+
+// Arbitragem desta edição (no lugar do Tico) + churrasco
+export const CONFIRMED_REFEREE: string = 'Murilo';
+
+// Convidados confirmados só para a resenha/churrasco no Bar do Alex
+export const CONFIRMED_RESENHA: string[] = ['Everton', 'Burguês', 'Finado', 'Orecio'];

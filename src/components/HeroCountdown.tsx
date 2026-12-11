@@ -47,7 +47,7 @@ export const HeroCountdown: React.FC<HeroCountdownProps> = ({ onOpenConfirmModal
     if (navigator.share) {
       navigator.share({
         title: 'Jogo Festivo de Fim de Ano: Amigos do Badem VS Amigos do Becala',
-        text: 'Vem aí o tradicional Clássico de Fim de Ano em Dezembro/2026! Confira o campo interativo, escalações e vote no Bola Cheia vs Bola Murcha.',
+        text: 'É sábado, 12/12/2026 às 12h, no Centro Esportivo Aramis Polli (Vila Hortolândia): o tradicional Clássico de Fim de Ano! Confira os confirmados e vote no Bola Cheia vs Bola Murcha.',
         url: window.location.href,
       }).catch(() => {});
     } else {
@@ -60,7 +60,7 @@ export const HeroCountdown: React.FC<HeroCountdownProps> = ({ onOpenConfirmModal
   const handleShareWhatsApp = () => {
     const text = encodeURIComponent(
       '⚽ *JOGO FESTIVO DE FIM DE ANO: Amigos do Badem VS Amigos do Becala*\n\n' +
-      '🔥 A resenha e o clássico mais aguardado de Dezembro/2026! Acesse o site oficial para conferir a escalação tática no campinho, histórico dos confrontos e votar no Bola Cheia vs Bola Murcha:\n' +
+      '🔥 É sábado, 12/12/2026 às 12h, no Centro Esportivo Aramis Polli (Vila Hortolândia)! Depois do jogo, resenha e churrasco no Bar do Alex. Confira os confirmados e vote no Bola Cheia vs Bola Murcha:\n' +
       window.location.href
     );
     const whatsappUrl = `https://api.whatsapp.com/send?text=${text}`;
@@ -122,10 +122,10 @@ export const HeroCountdown: React.FC<HeroCountdownProps> = ({ onOpenConfirmModal
           <div className="flex items-center gap-2 mb-4 pb-3 border-b border-slate-800">
             <AlertCircle className="w-5 h-5 text-amber-400 shrink-0" />
             <span className="text-xs sm:text-sm font-semibold text-slate-200">
-              Status Oficial do Evento de Dezembro/2026:
+              Status Oficial do Evento:
             </span>
             <span className="ml-auto text-[11px] px-2 py-0.5 rounded bg-amber-400/20 text-amber-300 border border-amber-400/30 font-bold uppercase tracking-wider">
-              Em Planejamento
+              Confirmado
             </span>
           </div>
 
@@ -136,8 +136,8 @@ export const HeroCountdown: React.FC<HeroCountdownProps> = ({ onOpenConfirmModal
               </div>
               <div>
                 <p className="text-[11px] font-bold text-slate-400 uppercase tracking-wider">Data do Jogo</p>
-                <p className="text-sm sm:text-base font-bold text-white mt-0.5">Dezembro / 2026</p>
-                <p className="text-xs text-amber-400/90 font-medium">(Dia a definir)</p>
+                <p className="text-sm sm:text-base font-bold text-white mt-0.5">12 de dezembro de 2026</p>
+                <p className="text-xs text-amber-400/90 font-medium">(sábado)</p>
               </div>
             </div>
 
@@ -147,8 +147,8 @@ export const HeroCountdown: React.FC<HeroCountdownProps> = ({ onOpenConfirmModal
               </div>
               <div>
                 <p className="text-[11px] font-bold text-slate-400 uppercase tracking-wider">Horário</p>
-                <p className="text-sm sm:text-base font-bold text-white mt-0.5">A definir</p>
-                <p className="text-xs text-slate-400">(Tarde / Confraternização)</p>
+                <p className="text-sm sm:text-base font-bold text-white mt-0.5">12h00</p>
+                <p className="text-xs text-slate-400">(bola rolando ao meio-dia)</p>
               </div>
             </div>
 
@@ -158,20 +158,20 @@ export const HeroCountdown: React.FC<HeroCountdownProps> = ({ onOpenConfirmModal
               </div>
               <div>
                 <p className="text-[11px] font-bold text-slate-400 uppercase tracking-wider">Local & Arena</p>
-                <p className="text-sm sm:text-base font-bold text-white mt-0.5">A definir</p>
-                <p className="text-xs text-slate-400">(Campo / Arena em votação)</p>
+                <p className="text-sm sm:text-base font-bold text-white mt-0.5">Centro Esportivo Aramis Polli</p>
+                <p className="text-xs text-slate-400">(Vila Hortolândia)</p>
               </div>
             </div>
           </div>
 
           <div className="mt-4 pt-3 border-t border-slate-800/80 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-400">
-            <span>* Assim que a comissão técnica bater o martelo sobre a data exata e o campo, atualizaremos aqui!</span>
+            <span>🍖 Depois do jogo: resenha e churrasco no <strong className="text-slate-200">Bar do Alex</strong> (Vila Hortolândia).</span>
             <button
               onClick={onOpenConfirmModal}
               className="text-emerald-400 hover:text-emerald-300 font-semibold underline underline-offset-4 flex items-center gap-1 cursor-pointer"
             >
               <Bell className="w-3.5 h-3.5" />
-              Quero ser avisado da confirmação
+              Confirmar minha presença
             </button>
           </div>
         </motion.div>
@@ -185,7 +185,7 @@ export const HeroCountdown: React.FC<HeroCountdownProps> = ({ onOpenConfirmModal
         >
           <div className="text-center mb-3">
             <span className="text-xs font-bold uppercase tracking-widest text-slate-400">
-              Contagem Regressiva para Dezembro de 2026
+              Contagem Regressiva para o Jogo — 12/12 às 12h
             </span>
           </div>
 

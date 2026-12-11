@@ -90,7 +90,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenConfirmModal }) => {
               </span>
               <p className="text-xs font-semibold text-slate-400 flex items-center gap-1">
                 <Calendar className="w-3 h-3 text-emerald-400" />
-                Jogo Festivo de Fim de Ano • Dezembro/2026
+                Jogo Festivo de Fim de Ano • 12/12/2026 às 12h
               </p>
             </div>
           </a>

@@ -41,7 +41,7 @@ export const SquadsSection: React.FC<SquadsSectionProps> = ({
           <div>
             <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-blue-500/10 text-blue-400 border border-blue-500/20 mb-2">
               <UserCheck className="w-3.5 h-3.5" />
-              Edição Dezembro/2026
+              Edição 12/12/2026
             </div>
             <h2 className="font-display text-3xl sm:text-4xl font-black uppercase text-white tracking-tight">
               Atletas Confirmados no <span className="text-amber-400">Esquadrão</span>

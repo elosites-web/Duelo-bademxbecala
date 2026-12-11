@@ -23,7 +23,7 @@ export const Footer: React.FC = () => {
             </p>
             <div className="flex items-center gap-2 text-[11px] text-emerald-400 font-semibold">
               <span className="w-2 h-2 rounded-full bg-emerald-400 animate-ping" />
-              Edição Oficial Programada para Dezembro / 2026
+              Edição Oficial — Sábado, 12/12/2026 às 12h
             </div>
           </div>
 
@@ -33,11 +33,9 @@ export const Footer: React.FC = () => {
               <Calendar className="w-3.5 h-3.5 text-blue-400" /> Informações Oficiais do Jogo
             </h4>
             <ul className="space-y-1.5 text-slate-400 text-xs">
-              <li>• <strong>Mês Previsto:</strong> Dezembro de 2026</li>
-              <li>• <strong>Data exata:</strong> A definir pela comissão organizadora</li>
-              <li>• <strong>Horário:</strong> A definir</li>
-              <li>• <strong>Local da Partida:</strong> Campo / Arena a ser confirmada</li>
-              <li>• <strong>Pós-Jogo:</strong> Churrasco de confraternização e roda de samba</li>
+              <li>• <strong>Data e Horário:</strong> Sábado, 12/12/2026 às 12h</li>
+              <li>• <strong>Local da Partida:</strong> Centro Esportivo Aramis Polli — Vila Hortolândia</li>
+              <li>• <strong>Pós-Jogo:</strong> Resenha e churrasco no Bar do Alex (Vila Hortolândia)</li>
             </ul>
           </div>
 
