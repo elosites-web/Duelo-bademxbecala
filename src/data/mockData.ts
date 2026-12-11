@@ -596,7 +596,7 @@ export const INITIAL_PLAYERS: Player[] = [
     team: 'becala',
     position: 'Atacante',
     roleDescription: 'Confirmado para o clássico de 12/12/2026 e para a resenha no Bar do Alex',
-    avatarUrl: 'https://ui-avatars.com/api/?name=Robertinho&background=b91c1c&color=fff&bold=true&size=256',
+    avatarUrl: '/avatars/robertinho.jpg',
     pitchCoords: { x: 54, y: 50 },
     confirmed: true,
     starter: true,
