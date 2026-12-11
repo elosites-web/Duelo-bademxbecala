@@ -227,7 +227,7 @@ export const INITIAL_PLAYERS: Player[] = [
     team: 'badem',
     position: 'Atacante',
     roleDescription: 'Confirmado para o clássico de 12/12/2026 e para a resenha no Bar do Alex',
-    avatarUrl: 'https://ui-avatars.com/api/?name=Nani&background=1d4ed8&color=fff&bold=true&size=256',
+    avatarUrl: '/avatars/nani.jpg',
     pitchCoords: { x: 42, y: 35 },
     confirmed: true,
     starter: true,
